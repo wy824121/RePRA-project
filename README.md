@@ -2,6 +2,8 @@
 
 **Zero-Shot Mobile Traffic Forecasting in Carrier Networks**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25366932.svg)](https://doi.org/10.5281/zenodo.25366932)
+
 ## Introduction
 
 **RePRA** is a zero-shot retrieval-augmented forecasting framework for mobile traffic. It replaces fixed top-K retrieval and black-box latent matching with **residual-pursuit retrieval** in the raw data space and **candidate-aware cross-attention** over the retrieved samples.
@@ -150,6 +152,8 @@ If you find this work useful, please cite:
   author={[Author Names]}
 }
 ```
+
+The archived code release is available on Zenodo: [10.5281/zenodo.25366932](https://doi.org/10.5281/zenodo.25366932) (version v1.0.1: [10.5281/zenodo.25366933](https://doi.org/10.5281/zenodo.25366933)).
 
 ## License
 

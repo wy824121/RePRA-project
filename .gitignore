@@ -1,0 +1,49 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data files (only the root-level data directory; keep repra/data package tracked)
+/data/
+*.csv
+*.parquet
+
+# Retrieval database
+retrieval_database/
+*.pkl
+
+# Model checkpoints
+checkpoints/
+*.pth
+*.pt
+
+# Results
+results/
+*.npz
+*.json
+
+# Logs
+logs/
+*.log
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Paper manuscript (not uploaded to the repository)
+*.tex
+
+# OS files
+.DS_Store
+Thumbs.db

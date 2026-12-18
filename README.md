@@ -152,5 +152,4 @@ If you find this work useful, please cite:
 ```
 
 ## Acknowledgements
-
-The engineering framework follows [Cross-RAG](https://github.com/), and the backbone is based on [Chronos-Bolt](https://github.com/amazon-science/chronos-forecasting).
+the backbone is based on [Chronos-Bolt](https://github.com/amazon-science/chronos-forecasting).

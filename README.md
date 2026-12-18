@@ -151,5 +151,10 @@ If you find this work useful, please cite:
 }
 ```
 
+## License
+
+This project is released under the [MIT License](LICENSE).
+
 ## Acknowledgements
-the backbone is based on [Chronos-Bolt](https://github.com/amazon-science/chronos-forecasting).
+
+The backbone is based on [Chronos-Bolt](https://github.com/amazon-science/chronos-forecasting).
